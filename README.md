@@ -22,5 +22,5 @@ Information Retrieval with Vector Databases
 Module 4: LLMs and Text Generation  
 LLMs and Text Generation  
 
-Module 4 Wrap Up
 Module 5: RAG Systems in Production
+
